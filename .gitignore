@@ -1,0 +1,21 @@
+# Secrets - NEVER upload
+chatbot/firebase_key.json
+*.json.key
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Runtime / generated files
+flask_session/
+reports/
+health_report.txt
+
+# Replit / editor
+.replit
+.config/
+replit.md
+.vscode/
+.idea/
