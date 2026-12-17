@@ -87,11 +87,6 @@ Open **http://localhost:5000** in your browser.
 
 ---
 
-## 📸 Screenshots
-
-_Add screenshots here_
-
-<!-- ![Chat screen](screenshots/chat.png) -->
 
 ---
 
@@ -99,10 +94,8 @@ _Add screenshots here_
 
 Built as an **ASEP** project at Vishwakarma Institute of Technology, Pune.
 
-- **Sarthak Avhad**: _your role here (e.g. backend, Firebase integration)_
-- _Teammate name_
-- _Teammate name_
-- _Teammate name_
+- **Sarthak Avhad**
+
 
 ---
 
